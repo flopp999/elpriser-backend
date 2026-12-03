@@ -5,562 +5,586 @@
   "timezone": "UTC",
   "currency": "NOK",
   "unit": "kWh",
-  "exchange_rate_eur": 10.673494,
+  "exchange_rate_eur": 10.654087,
   "source": "ENTSO-E Transparency Platform",
-  "updated_at": "2026-12-02T13:40:14.276207Z",
-  "count": 92,
+  "updated_at": "2026-12-03T12:40:15.516104Z",
+  "count": 96,
   "prices": [
     {
       "start": "2026-12-03T00:00:00Z",
       "end": "2026-12-03T00:15:00Z",
-      "price_kwh": 2.14516,
-      "price_mwh": 2145.16
+      "price_kwh": 2.14126,
+      "price_mwh": 2141.26
     },
     {
       "start": "2026-12-03T00:15:00Z",
       "end": "2026-12-03T00:30:00Z",
-      "price_kwh": 2.12936,
-      "price_mwh": 2129.36
+      "price_kwh": 2.12549,
+      "price_mwh": 2125.49
     },
     {
       "start": "2026-12-03T00:30:00Z",
       "end": "2026-12-03T00:45:00Z",
-      "price_kwh": 2.12157,
-      "price_mwh": 2121.57
+      "price_kwh": 2.11771,
+      "price_mwh": 2117.71
     },
     {
       "start": "2026-12-03T00:45:00Z",
       "end": "2026-12-03T01:00:00Z",
-      "price_kwh": 2.11666,
-      "price_mwh": 2116.66
+      "price_kwh": 2.11281,
+      "price_mwh": 2112.81
     },
     {
       "start": "2026-12-03T01:00:00Z",
       "end": "2026-12-03T01:15:00Z",
-      "price_kwh": 2.11431,
-      "price_mwh": 2114.31
+      "price_kwh": 2.11047,
+      "price_mwh": 2110.47
     },
     {
       "start": "2026-12-03T01:15:00Z",
       "end": "2026-12-03T01:30:00Z",
-      "price_kwh": 2.11271,
-      "price_mwh": 2112.71
+      "price_kwh": 2.10887,
+      "price_mwh": 2108.87
     },
     {
       "start": "2026-12-03T01:30:00Z",
       "end": "2026-12-03T01:45:00Z",
-      "price_kwh": 2.10994,
-      "price_mwh": 2109.94
+      "price_kwh": 2.1061,
+      "price_mwh": 2106.1
     },
     {
       "start": "2026-12-03T01:45:00Z",
       "end": "2026-12-03T02:00:00Z",
-      "price_kwh": 2.11026,
-      "price_mwh": 2110.26
+      "price_kwh": 2.10642,
+      "price_mwh": 2106.42
     },
     {
       "start": "2026-12-03T02:00:00Z",
       "end": "2026-12-03T02:15:00Z",
-      "price_kwh": 2.11282,
-      "price_mwh": 2112.82
+      "price_kwh": 2.10898,
+      "price_mwh": 2108.98
     },
     {
       "start": "2026-12-03T02:15:00Z",
       "end": "2026-12-03T02:30:00Z",
-      "price_kwh": 2.11271,
-      "price_mwh": 2112.71
+      "price_kwh": 2.10887,
+      "price_mwh": 2108.87
     },
     {
       "start": "2026-12-03T02:30:00Z",
       "end": "2026-12-03T02:45:00Z",
-      "price_kwh": 2.11228,
-      "price_mwh": 2112.28
+      "price_kwh": 2.10844,
+      "price_mwh": 2108.44
     },
     {
       "start": "2026-12-03T02:45:00Z",
       "end": "2026-12-03T03:00:00Z",
-      "price_kwh": 2.10919,
-      "price_mwh": 2109.19
+      "price_kwh": 2.10535,
+      "price_mwh": 2105.35
     },
     {
       "start": "2026-12-03T03:00:00Z",
       "end": "2026-12-03T03:15:00Z",
-      "price_kwh": 2.11325,
-      "price_mwh": 2113.25
+      "price_kwh": 2.1094,
+      "price_mwh": 2109.4
     },
     {
       "start": "2026-12-03T03:15:00Z",
       "end": "2026-12-03T03:30:00Z",
-      "price_kwh": 2.11271,
-      "price_mwh": 2112.71
+      "price_kwh": 2.10887,
+      "price_mwh": 2108.87
     },
     {
       "start": "2026-12-03T03:30:00Z",
       "end": "2026-12-03T03:45:00Z",
-      "price_kwh": 2.11207,
-      "price_mwh": 2112.07
+      "price_kwh": 2.10823,
+      "price_mwh": 2108.23
     },
     {
       "start": "2026-12-03T03:45:00Z",
       "end": "2026-12-03T04:00:00Z",
-      "price_kwh": 2.11421,
-      "price_mwh": 2114.21
+      "price_kwh": 2.11036,
+      "price_mwh": 2110.36
     },
     {
       "start": "2026-12-03T04:00:00Z",
       "end": "2026-12-03T04:15:00Z",
-      "price_kwh": 2.11997,
-      "price_mwh": 2119.97
+      "price_kwh": 2.11611,
+      "price_mwh": 2116.11
     },
     {
       "start": "2026-12-03T04:15:00Z",
       "end": "2026-12-03T04:30:00Z",
-      "price_kwh": 2.12637,
-      "price_mwh": 2126.37
+      "price_kwh": 2.12251,
+      "price_mwh": 2122.51
     },
     {
       "start": "2026-12-03T04:30:00Z",
       "end": "2026-12-03T04:45:00Z",
-      "price_kwh": 2.1426,
-      "price_mwh": 2142.6
+      "price_kwh": 2.1387,
+      "price_mwh": 2138.7
     },
     {
       "start": "2026-12-03T04:45:00Z",
       "end": "2026-12-03T05:00:00Z",
-      "price_kwh": 2.1648,
-      "price_mwh": 2164.8
+      "price_kwh": 2.16086,
+      "price_mwh": 2160.86
     },
     {
       "start": "2026-12-03T05:00:00Z",
       "end": "2026-12-03T05:15:00Z",
-      "price_kwh": 2.17835,
-      "price_mwh": 2178.35
+      "price_kwh": 2.17439,
+      "price_mwh": 2174.39
     },
     {
       "start": "2026-12-03T05:15:00Z",
       "end": "2026-12-03T05:30:00Z",
-      "price_kwh": 2.24303,
-      "price_mwh": 2243.03
+      "price_kwh": 2.23896,
+      "price_mwh": 2238.96
     },
     {
       "start": "2026-12-03T05:30:00Z",
       "end": "2026-12-03T05:45:00Z",
-      "price_kwh": 2.25275,
-      "price_mwh": 2252.75
+      "price_kwh": 2.24865,
+      "price_mwh": 2248.65
     },
     {
       "start": "2026-12-03T05:45:00Z",
       "end": "2026-12-03T06:00:00Z",
-      "price_kwh": 2.27666,
-      "price_mwh": 2276.66
+      "price_kwh": 2.27252,
+      "price_mwh": 2272.52
     },
     {
       "start": "2026-12-03T06:00:00Z",
       "end": "2026-12-03T06:15:00Z",
-      "price_kwh": 2.30558,
-      "price_mwh": 2305.58
+      "price_kwh": 2.30139,
+      "price_mwh": 2301.39
     },
     {
       "start": "2026-12-03T06:15:00Z",
       "end": "2026-12-03T06:30:00Z",
-      "price_kwh": 2.35553,
-      "price_mwh": 2355.53
+      "price_kwh": 2.35125,
+      "price_mwh": 2351.25
     },
     {
       "start": "2026-12-03T06:30:00Z",
       "end": "2026-12-03T06:45:00Z",
-      "price_kwh": 2.39374,
-      "price_mwh": 2393.74
+      "price_kwh": 2.38939,
+      "price_mwh": 2389.39
     },
     {
       "start": "2026-12-03T06:45:00Z",
       "end": "2026-12-03T07:00:00Z",
-      "price_kwh": 2.4215,
-      "price_mwh": 2421.5
+      "price_kwh": 2.41709,
+      "price_mwh": 2417.09
     },
     {
       "start": "2026-12-03T07:00:00Z",
       "end": "2026-12-03T07:15:00Z",
-      "price_kwh": 2.49536,
-      "price_mwh": 2495.36
+      "price_kwh": 2.49082,
+      "price_mwh": 2490.82
     },
     {
       "start": "2026-12-03T07:15:00Z",
       "end": "2026-12-03T07:30:00Z",
-      "price_kwh": 2.60401,
-      "price_mwh": 2604.01
+      "price_kwh": 2.59928,
+      "price_mwh": 2599.28
     },
     {
       "start": "2026-12-03T07:30:00Z",
       "end": "2026-12-03T07:45:00Z",
-      "price_kwh": 2.66496,
-      "price_mwh": 2664.96
+      "price_kwh": 2.66011,
+      "price_mwh": 2660.11
     },
     {
       "start": "2026-12-03T07:45:00Z",
       "end": "2026-12-03T08:00:00Z",
-      "price_kwh": 2.72131,
-      "price_mwh": 2721.31
+      "price_kwh": 2.71637,
+      "price_mwh": 2716.37
     },
     {
       "start": "2026-12-03T08:00:00Z",
       "end": "2026-12-03T08:15:00Z",
-      "price_kwh": 2.72153,
-      "price_mwh": 2721.53
+      "price_kwh": 2.71658,
+      "price_mwh": 2716.58
     },
     {
       "start": "2026-12-03T08:15:00Z",
       "end": "2026-12-03T08:30:00Z",
-      "price_kwh": 2.72099,
-      "price_mwh": 2720.99
+      "price_kwh": 2.71605,
+      "price_mwh": 2716.05
     },
     {
       "start": "2026-12-03T08:30:00Z",
       "end": "2026-12-03T08:45:00Z",
-      "price_kwh": 2.67072,
-      "price_mwh": 2670.72
+      "price_kwh": 2.66587,
+      "price_mwh": 2665.87
     },
     {
       "start": "2026-12-03T08:45:00Z",
       "end": "2026-12-03T09:00:00Z",
-      "price_kwh": 2.65706,
-      "price_mwh": 2657.06
+      "price_kwh": 2.65223,
+      "price_mwh": 2652.23
     },
     {
       "start": "2026-12-03T09:00:00Z",
       "end": "2026-12-03T09:15:00Z",
-      "price_kwh": 2.57103,
-      "price_mwh": 2571.03
+      "price_kwh": 2.56636,
+      "price_mwh": 2566.36
     },
     {
       "start": "2026-12-03T09:15:00Z",
       "end": "2026-12-03T09:30:00Z",
-      "price_kwh": 2.5167,
-      "price_mwh": 2516.7
+      "price_kwh": 2.51213,
+      "price_mwh": 2512.13
     },
     {
       "start": "2026-12-03T09:30:00Z",
       "end": "2026-12-03T09:45:00Z",
-      "price_kwh": 2.49525,
-      "price_mwh": 2495.25
+      "price_kwh": 2.49071,
+      "price_mwh": 2490.71
     },
     {
       "start": "2026-12-03T09:45:00Z",
       "end": "2026-12-03T10:00:00Z",
-      "price_kwh": 2.49376,
-      "price_mwh": 2493.76
+      "price_kwh": 2.48922,
+      "price_mwh": 2489.22
     },
     {
       "start": "2026-12-03T10:00:00Z",
       "end": "2026-12-03T10:15:00Z",
-      "price_kwh": 2.53101,
-      "price_mwh": 2531.01
+      "price_kwh": 2.5264,
+      "price_mwh": 2526.4
     },
     {
       "start": "2026-12-03T10:15:00Z",
       "end": "2026-12-03T10:30:00Z",
-      "price_kwh": 2.49899,
-      "price_mwh": 2498.99
+      "price_kwh": 2.49444,
+      "price_mwh": 2494.44
     },
     {
       "start": "2026-12-03T10:30:00Z",
       "end": "2026-12-03T10:45:00Z",
-      "price_kwh": 2.66581,
-      "price_mwh": 2665.81
+      "price_kwh": 2.66096,
+      "price_mwh": 2660.96
     },
     {
       "start": "2026-12-03T10:45:00Z",
       "end": "2026-12-03T11:00:00Z",
-      "price_kwh": 2.58267,
-      "price_mwh": 2582.67
+      "price_kwh": 2.57797,
+      "price_mwh": 2577.97
     },
     {
       "start": "2026-12-03T11:00:00Z",
       "end": "2026-12-03T11:15:00Z",
-      "price_kwh": 2.57487,
-      "price_mwh": 2574.87
+      "price_kwh": 2.57019,
+      "price_mwh": 2570.19
     },
     {
       "start": "2026-12-03T11:15:00Z",
       "end": "2026-12-03T11:30:00Z",
-      "price_kwh": 2.57242,
-      "price_mwh": 2572.42
+      "price_kwh": 2.56774,
+      "price_mwh": 2567.74
     },
     {
       "start": "2026-12-03T11:30:00Z",
       "end": "2026-12-03T11:45:00Z",
-      "price_kwh": 2.51201,
-      "price_mwh": 2512.01
+      "price_kwh": 2.50744,
+      "price_mwh": 2507.44
     },
     {
       "start": "2026-12-03T11:45:00Z",
       "end": "2026-12-03T12:00:00Z",
-      "price_kwh": 2.53538,
-      "price_mwh": 2535.38
+      "price_kwh": 2.53077,
+      "price_mwh": 2530.77
     },
     {
       "start": "2026-12-03T12:00:00Z",
       "end": "2026-12-03T12:15:00Z",
-      "price_kwh": 2.58224,
-      "price_mwh": 2582.24
+      "price_kwh": 2.57754,
+      "price_mwh": 2577.54
     },
     {
       "start": "2026-12-03T12:15:00Z",
       "end": "2026-12-03T12:30:00Z",
-      "price_kwh": 2.49578,
-      "price_mwh": 2495.78
+      "price_kwh": 2.49125,
+      "price_mwh": 2491.25
     },
     {
       "start": "2026-12-03T12:30:00Z",
       "end": "2026-12-03T12:45:00Z",
-      "price_kwh": 2.49952,
-      "price_mwh": 2499.52
+      "price_kwh": 2.49497,
+      "price_mwh": 2494.97
     },
     {
       "start": "2026-12-03T12:45:00Z",
       "end": "2026-12-03T13:00:00Z",
-      "price_kwh": 2.49952,
-      "price_mwh": 2499.52
+      "price_kwh": 2.49497,
+      "price_mwh": 2494.97
     },
     {
       "start": "2026-12-03T13:00:00Z",
       "end": "2026-12-03T13:15:00Z",
-      "price_kwh": 2.49781,
-      "price_mwh": 2497.81
+      "price_kwh": 2.49327,
+      "price_mwh": 2493.27
     },
     {
       "start": "2026-12-03T13:15:00Z",
       "end": "2026-12-03T13:30:00Z",
-      "price_kwh": 2.49834,
-      "price_mwh": 2498.34
+      "price_kwh": 2.4938,
+      "price_mwh": 2493.8
     },
     {
       "start": "2026-12-03T13:30:00Z",
       "end": "2026-12-03T13:45:00Z",
-      "price_kwh": 2.50005,
-      "price_mwh": 2500.05
+      "price_kwh": 2.49551,
+      "price_mwh": 2495.51
     },
     {
       "start": "2026-12-03T13:45:00Z",
       "end": "2026-12-03T14:00:00Z",
-      "price_kwh": 2.54296,
-      "price_mwh": 2542.96
+      "price_kwh": 2.53834,
+      "price_mwh": 2538.34
     },
     {
       "start": "2026-12-03T14:00:00Z",
       "end": "2026-12-03T14:15:00Z",
-      "price_kwh": 2.54467,
-      "price_mwh": 2544.67
+      "price_kwh": 2.54004,
+      "price_mwh": 2540.04
     },
     {
       "start": "2026-12-03T14:15:00Z",
       "end": "2026-12-03T14:30:00Z",
-      "price_kwh": 2.69367,
-      "price_mwh": 2693.67
+      "price_kwh": 2.68877,
+      "price_mwh": 2688.77
     },
     {
       "start": "2026-12-03T14:30:00Z",
       "end": "2026-12-03T14:45:00Z",
-      "price_kwh": 2.78653,
-      "price_mwh": 2786.53
+      "price_kwh": 2.78146,
+      "price_mwh": 2781.46
     },
     {
       "start": "2026-12-03T14:45:00Z",
       "end": "2026-12-03T15:00:00Z",
-      "price_kwh": 2.88078,
-      "price_mwh": 2880.78
+      "price_kwh": 2.87554,
+      "price_mwh": 2875.54
     },
     {
       "start": "2026-12-03T15:00:00Z",
       "end": "2026-12-03T15:15:00Z",
-      "price_kwh": 2.49834,
-      "price_mwh": 2498.34
+      "price_kwh": 2.4938,
+      "price_mwh": 2493.8
     },
     {
       "start": "2026-12-03T15:15:00Z",
       "end": "2026-12-03T15:30:00Z",
-      "price_kwh": 2.54317,
-      "price_mwh": 2543.17
+      "price_kwh": 2.53855,
+      "price_mwh": 2538.55
     },
     {
       "start": "2026-12-03T15:30:00Z",
       "end": "2026-12-03T15:45:00Z",
-      "price_kwh": 2.66752,
-      "price_mwh": 2667.52
+      "price_kwh": 2.66267,
+      "price_mwh": 2662.67
     },
     {
       "start": "2026-12-03T15:45:00Z",
       "end": "2026-12-03T16:00:00Z",
-      "price_kwh": 2.69239,
-      "price_mwh": 2692.39
+      "price_kwh": 2.68749,
+      "price_mwh": 2687.49
     },
     {
       "start": "2026-12-03T16:00:00Z",
       "end": "2026-12-03T16:15:00Z",
-      "price_kwh": 2.5309,
-      "price_mwh": 2530.9
+      "price_kwh": 2.5263,
+      "price_mwh": 2526.3
     },
     {
       "start": "2026-12-03T16:15:00Z",
       "end": "2026-12-03T16:30:00Z",
-      "price_kwh": 2.49717,
-      "price_mwh": 2497.17
+      "price_kwh": 2.49263,
+      "price_mwh": 2492.63
     },
     {
       "start": "2026-12-03T16:30:00Z",
       "end": "2026-12-03T16:45:00Z",
-      "price_kwh": 2.4992,
-      "price_mwh": 2499.2
+      "price_kwh": 2.49465,
+      "price_mwh": 2494.65
     },
     {
       "start": "2026-12-03T16:45:00Z",
       "end": "2026-12-03T17:00:00Z",
-      "price_kwh": 2.49664,
-      "price_mwh": 2496.64
+      "price_kwh": 2.4921,
+      "price_mwh": 2492.1
     },
     {
       "start": "2026-12-03T17:00:00Z",
       "end": "2026-12-03T17:15:00Z",
-      "price_kwh": 2.48853,
-      "price_mwh": 2488.53
+      "price_kwh": 2.484,
+      "price_mwh": 2484.0
     },
     {
       "start": "2026-12-03T17:15:00Z",
       "end": "2026-12-03T17:30:00Z",
-      "price_kwh": 2.48287,
-      "price_mwh": 2482.87
+      "price_kwh": 2.47835,
+      "price_mwh": 2478.35
     },
     {
       "start": "2026-12-03T17:30:00Z",
       "end": "2026-12-03T17:45:00Z",
-      "price_kwh": 2.46472,
-      "price_mwh": 2464.72
+      "price_kwh": 2.46024,
+      "price_mwh": 2460.24
     },
     {
       "start": "2026-12-03T17:45:00Z",
       "end": "2026-12-03T18:00:00Z",
-      "price_kwh": 2.43943,
-      "price_mwh": 2439.43
+      "price_kwh": 2.43499,
+      "price_mwh": 2434.99
     },
     {
       "start": "2026-12-03T18:00:00Z",
       "end": "2026-12-03T18:15:00Z",
-      "price_kwh": 2.41936,
-      "price_mwh": 2419.36
+      "price_kwh": 2.41496,
+      "price_mwh": 2414.96
     },
     {
       "start": "2026-12-03T18:15:00Z",
       "end": "2026-12-03T18:30:00Z",
-      "price_kwh": 2.40452,
-      "price_mwh": 2404.52
+      "price_kwh": 2.40015,
+      "price_mwh": 2400.15
     },
     {
       "start": "2026-12-03T18:30:00Z",
       "end": "2026-12-03T18:45:00Z",
-      "price_kwh": 2.40175,
-      "price_mwh": 2401.75
+      "price_kwh": 2.39738,
+      "price_mwh": 2397.38
     },
     {
       "start": "2026-12-03T18:45:00Z",
       "end": "2026-12-03T19:00:00Z",
-      "price_kwh": 2.38894,
-      "price_mwh": 2388.94
+      "price_kwh": 2.3846,
+      "price_mwh": 2384.6
     },
     {
       "start": "2026-12-03T19:00:00Z",
       "end": "2026-12-03T19:15:00Z",
-      "price_kwh": 2.33846,
-      "price_mwh": 2338.46
+      "price_kwh": 2.3342,
+      "price_mwh": 2334.2
     },
     {
       "start": "2026-12-03T19:15:00Z",
       "end": "2026-12-03T19:30:00Z",
-      "price_kwh": 2.30814,
-      "price_mwh": 2308.14
+      "price_kwh": 2.30395,
+      "price_mwh": 2303.95
     },
     {
       "start": "2026-12-03T19:30:00Z",
       "end": "2026-12-03T19:45:00Z",
-      "price_kwh": 2.30857,
-      "price_mwh": 2308.57
+      "price_kwh": 2.30437,
+      "price_mwh": 2304.37
     },
     {
       "start": "2026-12-03T19:45:00Z",
       "end": "2026-12-03T20:00:00Z",
-      "price_kwh": 2.30451,
-      "price_mwh": 2304.51
+      "price_kwh": 2.30032,
+      "price_mwh": 2300.32
     },
     {
       "start": "2026-12-03T20:00:00Z",
       "end": "2026-12-03T20:15:00Z",
-      "price_kwh": 2.30291,
-      "price_mwh": 2302.91
+      "price_kwh": 2.29873,
+      "price_mwh": 2298.73
     },
     {
       "start": "2026-12-03T20:15:00Z",
       "end": "2026-12-03T20:30:00Z",
-      "price_kwh": 2.28594,
-      "price_mwh": 2285.94
+      "price_kwh": 2.28179,
+      "price_mwh": 2281.79
     },
     {
       "start": "2026-12-03T20:30:00Z",
       "end": "2026-12-03T20:45:00Z",
-      "price_kwh": 2.28359,
-      "price_mwh": 2283.59
+      "price_kwh": 2.27944,
+      "price_mwh": 2279.44
     },
     {
       "start": "2026-12-03T20:45:00Z",
       "end": "2026-12-03T21:00:00Z",
-      "price_kwh": 2.26246,
-      "price_mwh": 2262.46
+      "price_kwh": 2.25835,
+      "price_mwh": 2258.35
     },
     {
       "start": "2026-12-03T21:00:00Z",
       "end": "2026-12-03T21:15:00Z",
-      "price_kwh": 2.27591,
-      "price_mwh": 2275.91
+      "price_kwh": 2.27177,
+      "price_mwh": 2271.77
     },
     {
       "start": "2026-12-03T21:15:00Z",
       "end": "2026-12-03T21:30:00Z",
-      "price_kwh": 2.25926,
-      "price_mwh": 2259.26
+      "price_kwh": 2.25515,
+      "price_mwh": 2255.15
     },
     {
       "start": "2026-12-03T21:30:00Z",
       "end": "2026-12-03T21:45:00Z",
-      "price_kwh": 2.24997,
-      "price_mwh": 2249.97
+      "price_kwh": 2.24588,
+      "price_mwh": 2245.88
     },
     {
       "start": "2026-12-03T21:45:00Z",
       "end": "2026-12-03T22:00:00Z",
-      "price_kwh": 2.24122,
-      "price_mwh": 2241.22
+      "price_kwh": 2.23715,
+      "price_mwh": 2237.15
     },
     {
       "start": "2026-12-03T22:00:00Z",
       "end": "2026-12-03T22:15:00Z",
-      "price_kwh": 2.23193,
-      "price_mwh": 2231.93
+      "price_kwh": 2.22788,
+      "price_mwh": 2227.88
     },
     {
       "start": "2026-12-03T22:15:00Z",
       "end": "2026-12-03T22:30:00Z",
-      "price_kwh": 2.22414,
-      "price_mwh": 2224.14
+      "price_kwh": 2.2201,
+      "price_mwh": 2220.1
     },
     {
       "start": "2026-12-03T22:30:00Z",
       "end": "2026-12-03T22:45:00Z",
-      "price_kwh": 2.20184,
-      "price_mwh": 2201.84
+      "price_kwh": 2.19783,
+      "price_mwh": 2197.83
     },
     {
       "start": "2026-12-03T22:45:00Z",
       "end": "2026-12-03T23:00:00Z",
-      "price_kwh": 2.18497,
-      "price_mwh": 2184.97
+      "price_kwh": 2.181,
+      "price_mwh": 2181.0
+    },
+    {
+      "start": "2026-12-03T23:00:00Z",
+      "end": "2026-12-03T23:15:00Z",
+      "price_kwh": 2.28402,
+      "price_mwh": 2284.02
+    },
+    {
+      "start": "2026-12-03T23:15:00Z",
+      "end": "2026-12-03T23:30:00Z",
+      "price_kwh": 2.28903,
+      "price_mwh": 2289.03
+    },
+    {
+      "start": "2026-12-03T23:30:00Z",
+      "end": "2026-12-03T23:45:00Z",
+      "price_kwh": 2.28072,
+      "price_mwh": 2280.72
+    },
+    {
+      "start": "2026-12-03T23:45:00Z",
+      "end": "2026-12-04T00:00:00Z",
+      "price_kwh": 2.27134,
+      "price_mwh": 2271.34
     }
   ]
 }
