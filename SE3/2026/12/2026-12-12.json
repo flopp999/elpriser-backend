@@ -7,8 +7,8 @@
   "unit": "kWh",
   "exchange_rate_eur": 11.274001,
   "source": "ENTSO-E Transparency Platform",
-  "updated_at": "2026-12-12T06:46:02.573021Z",
-  "count": 92,
+  "updated_at": "2026-12-12T12:40:12.165966Z",
+  "count": 96,
   "prices": [
     {
       "start": "2026-12-12T00:00:00Z",
@@ -561,6 +561,30 @@
       "end": "2026-12-12T23:00:00Z",
       "price_kwh": 1.18794,
       "price_mwh": 1187.94
+    },
+    {
+      "start": "2026-12-12T23:00:00Z",
+      "end": "2026-12-12T23:15:00Z",
+      "price_kwh": 1.42098,
+      "price_mwh": 1420.98
+    },
+    {
+      "start": "2026-12-12T23:15:00Z",
+      "end": "2026-12-12T23:30:00Z",
+      "price_kwh": 1.42627,
+      "price_mwh": 1426.27
+    },
+    {
+      "start": "2026-12-12T23:30:00Z",
+      "end": "2026-12-12T23:45:00Z",
+      "price_kwh": 1.38366,
+      "price_mwh": 1383.66
+    },
+    {
+      "start": "2026-12-12T23:45:00Z",
+      "end": "2026-12-13T00:00:00Z",
+      "price_kwh": 1.25299,
+      "price_mwh": 1252.99
     }
   ]
 }
