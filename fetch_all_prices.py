@@ -147,7 +147,6 @@ def parse_entsoe_xml(xml_data: str, target_currency: str, eur_rates: dict[str, f
                     "start": slot_start.isoformat().replace("+00:00", "Z"),
                     "end": slot_end.isoformat().replace("+00:00", "Z"),
                     "price_kwh": round(local_kwh, 5),
-                    "price_mwh": round(local_mwh, 2),
                 })
 
     unique_prices = {item["start"]: item for item in prices}
@@ -188,7 +187,6 @@ def main():
 
     eur_rates = get_eur_exchange_rates()
     now_utc = datetime.now(timezone.utc)
-    updated_at = now_utc.isoformat().replace("+00:00", "Z")
 
     # Bestäm vilka datum som ska hämtas
     if CUSTOM_START_DATE and CUSTOM_END_DATE:
@@ -271,9 +269,6 @@ def main():
                 "timezone": "UTC",
                 "currency": currency,
                 "unit": "kWh",
-                "exchange_rate_eur": eur_rates.get(currency, 1.0),
-                "source": "ENTSO-E Transparency Platform",
-                "updated_at": updated_at,
                 "count": len(day_prices),
                 "prices": day_prices,
             }
