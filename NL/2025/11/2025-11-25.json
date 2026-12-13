@@ -8,7 +8,7 @@
   "exchange_rate_eur": 1.0,
   "source": "ENTSO-E Transparency Platform",
   "updated_at": "2026-11-17T07:11:40.145877Z",
-  "count": 100,
+  "count": 96,
   "prices": [
     {
       "start": "2025-11-25T00:00:00Z",
@@ -561,30 +561,6 @@
       "end": "2025-11-25T23:00:00Z",
       "price_kwh": 0.08635,
       "price_mwh": 86.35
-    },
-    {
-      "start": "2025-11-25T23:00:00Z",
-      "end": "2025-11-25T23:15:00Z",
-      "price_kwh": 0.0865,
-      "price_mwh": 86.5
-    },
-    {
-      "start": "2025-11-25T23:15:00Z",
-      "end": "2025-11-25T23:30:00Z",
-      "price_kwh": 0.08397,
-      "price_mwh": 83.97
-    },
-    {
-      "start": "2025-11-25T23:30:00Z",
-      "end": "2025-11-25T23:45:00Z",
-      "price_kwh": 0.086,
-      "price_mwh": 86.0
-    },
-    {
-      "start": "2025-11-25T23:45:00Z",
-      "end": "2025-11-26T00:00:00Z",
-      "price_kwh": 0.08625,
-      "price_mwh": 86.25
     },
     {
       "start": "2025-11-25T23:00:00Z",

@@ -180,6 +180,26 @@ def fetch_custom_period(
     return parse_entsoe_xml(xml_content, target_currency, eur_rates)
 
 
+def is_complete_file(path: str, day_date) -> bool:
+    """Sant om filen täcker 00:00 UTC till nästa dags 00:00 UTC obrutet och utan dubbletter."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            prices = json.load(f)["prices"]
+    except (OSError, ValueError, KeyError):
+        return False
+
+    t = datetime.combine(day_date, datetime.min.time(), tzinfo=timezone.utc)
+    day_end = t + timedelta(days=1)
+    try:
+        for p in prices:
+            if datetime.fromisoformat(p["start"].replace("Z", "+00:00")) != t:
+                return False
+            t = datetime.fromisoformat(p["end"].replace("Z", "+00:00"))
+    except (KeyError, TypeError, ValueError):
+        return False
+    return t == day_end
+
+
 def main():
     token = os.environ.get("ENTSOE_TOKEN")
     if not token:
@@ -189,7 +209,8 @@ def main():
     now_utc = datetime.now(timezone.utc)
 
     # Bestäm vilka datum som ska hämtas
-    if CUSTOM_START_DATE and CUSTOM_END_DATE:
+    historical_mode = bool(CUSTOM_START_DATE and CUSTOM_END_DATE)
+    if historical_mode:
         start_date_obj = datetime.strptime(CUSTOM_START_DATE, "%Y-%m-%d").date()
         end_date_obj = datetime.strptime(CUSTOM_END_DATE, "%Y-%m-%d").date()
 
@@ -201,10 +222,11 @@ def main():
 
         print(f"Kör historiskt läge från {CUSTOM_START_DATE} till {CUSTOM_END_DATE} (delas upp i 3-månadersblock)...")
     else:
+        # Gårdagen tas med så att dess sista timme(ar) fylls i även om gårdagens körning uteblev
         today_utc = now_utc.date()
-        valid_dates = [today_utc, today_utc + timedelta(days=1)]
-        start_date_obj = today_utc
+        start_date_obj = today_utc - timedelta(days=1)
         end_date_obj = today_utc + timedelta(days=1)
+        valid_dates = [start_date_obj, today_utc, end_date_obj]
 
     success_count = 0
 
@@ -237,6 +259,9 @@ def main():
             chunk_start_date += timedelta(days=90)
             time.sleep(0.3)
 
+        # Grannblock kan innehålla samma leveransdygn (ENTSO-E svarar med hela dygn)
+        all_zone_prices = sorted({p["start"]: p for p in all_zone_prices}.values(), key=lambda p: p["start"])
+
         if not all_zone_prices:
             print(f"Varning: Inga priser hittades överhuvudtaget för {zone_dir}.")
             continue
@@ -253,6 +278,7 @@ def main():
             continue
 
         # Spara filerna per dag för zonen
+        saved_count = 0
         for day_date, day_prices in sorted(prices_by_day.items()):
             year_str = day_date.strftime("%Y")
             month_str = day_date.strftime("%m")
@@ -261,6 +287,10 @@ def main():
             dir_path = os.path.join(zone_dir, year_str, month_str)
             os.makedirs(dir_path, exist_ok=True)
             output_file = os.path.join(dir_path, f"{date_str}.json")
+
+            # Dagligt läge: skriv inte över en fil som redan är komplett
+            if not historical_mode and is_complete_file(output_file, day_date):
+                continue
 
             payload = {
                 "zone": zone_dir,
@@ -275,8 +305,9 @@ def main():
 
             with open(output_file, "w", encoding="utf-8") as f:
                 json.dump(payload, f, indent=2, ensure_ascii=False)
+            saved_count += 1
 
-        print(f"-> Sparade {len(prices_by_day)} dagars filer för {zone_dir}.")
+        print(f"-> Sparade {saved_count} dagars filer för {zone_dir} ({len(prices_by_day) - saved_count} redan kompletta).")
         success_count += 1
         time.sleep(0.4)
 
