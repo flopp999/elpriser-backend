@@ -89,6 +89,16 @@ def convert_currency(amount: float, from_curr: str, to_curr: str, eur_rates: dic
     return (amount / eur_rates[from_curr]) * eur_rates[to_curr]
 
 
+# Första leveransdygnet (1 okt 2025, CEST) med 15-minuterspriser i SDAC. Före det var
+# day-ahead-priset timpris; ENTSO-E kan då även svara med en extra 15-minutersserie
+# (t.ex. för DE-LU) som inte är SDAC-priset.
+SDAC_15MIN_GO_LIVE = datetime(2025, 9, 30, 22, 0, tzinfo=timezone.utc)
+
+
+def preferred_step(period_start: datetime) -> timedelta:
+    return timedelta(minutes=15) if period_start >= SDAC_15MIN_GO_LIVE else timedelta(hours=1)
+
+
 def parse_entsoe_xml(xml_data: str, target_currency: str, eur_rates: dict[str, float]) -> list[dict]:
     """Parsar ENTSO-E XML, hanterar valutaomvandling och fyller i saknade intervall."""
     root = ET.fromstring(xml_data)
@@ -101,7 +111,7 @@ def parse_entsoe_xml(xml_data: str, target_currency: str, eur_rates: dict[str, f
     def find_one(elem, path):
         return elem.find(path, ns) if ns else elem.find(path.replace("ns:", ""))
 
-    prices = []
+    periods = []  # (start, end, step, prices)
 
     for ts in find_all(root, ".//ns:TimeSeries"):
         curr_elem = find_one(ts, "ns:currency_Unit.name")
@@ -130,6 +140,7 @@ def parse_entsoe_xml(xml_data: str, target_currency: str, eur_rates: dict[str, f
                 amount = float(find_one(point, "ns:price.amount").text)
                 points[pos] = amount
 
+            prices = []
             last_price_mwh = None
             for pos in range(1, total_steps + 1):
                 if pos in points:
@@ -148,6 +159,20 @@ def parse_entsoe_xml(xml_data: str, target_currency: str, eur_rates: dict[str, f
                     "end": slot_end.isoformat().replace("+00:00", "Z"),
                     "price_kwh": round(local_kwh, 5),
                 })
+
+            periods.append((start_dt, end_dt, step, prices))
+
+    # Om flera serier med olika upplösning täcker samma tid: behåll den som är
+    # SDAC:s upplösning för leveransdygnet och släng de andra. Finns bara en, behålls den.
+    prices = []
+    for start_dt, end_dt, step, period_prices in periods:
+        want = preferred_step(start_dt)
+        if step != want and any(
+            q_step == want and q_start < end_dt and start_dt < q_end
+            for q_start, q_end, q_step, _ in periods
+        ):
+            continue
+        prices.extend(period_prices)
 
     unique_prices = {item["start"]: item for item in prices}
     return [unique_prices[k] for k in sorted(unique_prices.keys())]
